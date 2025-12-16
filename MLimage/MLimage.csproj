@@ -1,0 +1,143 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Data\Images\cat\1.jpg" />
+    <None Remove="Data\Images\cat\10.jpg" />
+    <None Remove="Data\Images\cat\10000.jpg" />
+    <None Remove="Data\Images\cat\10004.jpg" />
+    <None Remove="Data\Images\cat\10015.jpg" />
+    <None Remove="Data\Images\cat\10018.jpg" />
+    <None Remove="Data\Images\cat\1002.jpg" />
+    <None Remove="Data\Images\cat\10021.jpg" />
+    <None Remove="Data\Images\cat\10034.jpg" />
+    <None Remove="Data\Images\cat\10041.jpg" />
+    <None Remove="Data\Images\cat\1005.jpg" />
+    <None Remove="Data\Images\cat\10052.jpg" />
+    <None Remove="Data\Images\cat\10063.jpg" />
+    <None Remove="Data\Images\cat\10072.jpg" />
+    <None Remove="Data\Images\cat\10089.jpg" />
+    <None Remove="Data\Images\dog\10003.jpg" />
+    <None Remove="Data\Images\dog\10010.jpg" />
+    <None Remove="Data\Images\dog\10013.jpg" />
+    <None Remove="Data\Images\dog\10014.jpg" />
+    <None Remove="Data\Images\dog\10027.jpg" />
+    <None Remove="Data\Images\dog\10032.jpg" />
+    <None Remove="Data\Images\dog\10035.jpg" />
+    <None Remove="Data\Images\dog\10036.jpg" />
+    <None Remove="Data\Images\dog\10075.jpg" />
+    <None Remove="Data\Images\dog\1008.jpg" />
+    <None Remove="Data\Images\dog\10099.jpg" />
+    <None Remove="Data\Images\dog\101.jpg" />
+    <None Remove="Data\Images\dog\10110.jpg" />
+    <None Remove="Data\Images\dog\10116.jpg" />
+    <None Remove="Data\Images\dog\10120.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Data\Images\cat\1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10000.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10004.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10015.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10018.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\1002.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10021.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10034.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10041.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\1005.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10052.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10063.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10072.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\cat\10089.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10003.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10010.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10013.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10014.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10027.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10032.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10035.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10036.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10075.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\1008.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10099.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\101.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10110.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10116.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Data\Images\dog\10120.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML" Version="5.0.0" />
+    <PackageReference Include="Microsoft.ML.ImageAnalytics" Version="5.0.0" />
+    <PackageReference Include="Microsoft.ML.Vision" Version="5.0.0" />
+  </ItemGroup>
+
+</Project>
